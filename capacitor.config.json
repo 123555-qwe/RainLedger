@@ -1,0 +1,14 @@
+{
+  "appId": "app.rainledger.android",
+  "appName": "夜账 RainLedger",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#ffffff"
+    }
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

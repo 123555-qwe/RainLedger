@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "ruleId": "android-1-1",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-2",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-3",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-4",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-5",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-6",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-7",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-8",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-9",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-10",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-11",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-12",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-1-13",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-touch-target",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-target-gap",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-input-size",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-text-contrast",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-focus-visible",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-safe-area",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-four-destinations",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-button-states",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-reduced-motion",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-dialog-focus",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-input-label",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-inline-error",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-note-counter",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-record-draft",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-search-clear",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-empty-actions",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-read-failure",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-task-feedback",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-warning-queue",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-scroll-return",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-native-back",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-chip-focus",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-transaction-row",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "ruleId": "android-terminal-wording",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "androidDevices": [],
+  "manualRequired": [
+    "TalkBack 阅读顺序与播报",
+    "默认及系统最大字号",
+    "手势导航、三键导航、挖孔与软键盘",
+    "真实边缘命中及目标重叠",
+    "图表数据替代与状态辨识"
+  ],
+  "deviceAcceptance": [
+    {
+      "id": "talkback",
+      "ruleIds": [
+        "android-dialog-focus",
+        "android-inline-error",
+        "android-task-feedback"
+      ],
+      "device": null,
+      "androidVersion": null,
+      "fontScale": null,
+      "navigationMode": null,
+      "testedBy": null,
+      "testedAt": null,
+      "result": "pending",
+      "evidence": [],
+      "steps": [
+        "开启 TalkBack",
+        "遍历录入和筛选控件",
+        "触发错误与导出失败",
+        "检查确认弹窗焦点及取消后回归"
+      ]
+    },
+    {
+      "id": "system-font",
+      "ruleIds": [
+        "android-input-size"
+      ],
+      "device": null,
+      "androidVersion": null,
+      "fontScale": null,
+      "navigationMode": null,
+      "testedBy": null,
+      "testedAt": null,
+      "result": "pending",
+      "evidence": [],
+      "steps": [
+        "系统默认字号录入",
+        "系统最大字号重复录入、搜索和弹窗操作",
+        "检查标签、错误及按钮完整可读"
+      ]
+    },
+    {
+      "id": "system-insets",
+      "ruleIds": [
+        "android-safe-area"
+      ],
+      "device": null,
+      "androidVersion": null,
+      "fontScale": null,
+      "navigationMode": null,
+      "testedBy": null,
+      "testedAt": null,
+      "result": "pending",
+      "evidence": [],
+      "steps": [
+        "手势导航与三键导航分别测试",
+        "横竖屏与挖孔区域检查",
+        "打开和关闭软键盘",
+        "检查金额、保存操作和底栏可见可用"
+      ]
+    },
+    {
+      "id": "touch-hit",
+      "ruleIds": [
+        "android-touch-target",
+        "android-target-gap"
+      ],
+      "device": null,
+      "androidVersion": null,
+      "fontScale": null,
+      "navigationMode": null,
+      "testedBy": null,
+      "testedAt": null,
+      "result": "pending",
+      "evidence": [],
+      "steps": [
+        "逐个点按控件中心、四角及边缘",
+        "点按相邻控件间隔",
+        "记录误命中、遮挡或重叠"
+      ]
+    },
+    {
+      "id": "native-back",
+      "ruleIds": [
+        "android-native-back",
+        "android-record-draft"
+      ],
+      "device": null,
+      "androidVersion": null,
+      "fontScale": null,
+      "navigationMode": null,
+      "testedBy": null,
+      "testedAt": null,
+      "result": "pending",
+      "evidence": [],
+      "steps": [
+        "录入未提交内容后按系统返回",
+        "重新打开检查草稿",
+        "统计下钻后逐级返回",
+        "删除确认取消后回归有效入口"
+      ]
+    }
+  ]
+}

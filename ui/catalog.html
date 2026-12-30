@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Android 账本组件状态</title>
+<link rel="stylesheet" href="tokens.css"><script src="components.js"></script>
+<!--APP_STYLE-->
+<link rel="stylesheet" href="theme.css">
+<style>
+body{padding:24px;}main{max-width:960px;margin:auto;}section{margin-block:32px;}
+.samples{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.sample{padding:16px;border:1px solid var(--line);border-radius:12px;min-width:0;}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-block:16px;}
+h1{font-size:24px;}h2{font-size:20px;}label{display:block;margin:8px 0;}
+input,select{min-height:56px;font-size:1rem;background:var(--surface-2);color:var(--ink);border:1px solid #88a7bb;}
+#catalogFeedback{min-height:32px;}a{color:var(--cyan);}pre{white-space:pre-wrap;overflow-wrap:anywhere;}
+input,select{width:100%;min-width:0;max-width:100%;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}
+</style></head><body><main>
+<h1>雨夜终端 · Android 组件状态</h1><p>共享应用令牌、样式与渲染函数。使用模拟数据，可独立操作。</p>
+<div class="controls"><label for="fontScale">字号</label><select id="fontScale"><option value="1">默认</option><option value="2">200%</option></select>
+<label for="motion">动效</label><select id="motion"><option value="normal">跟随系统</option><option value="reduce">静态</option></select></div>
+<section><h2>操作按钮</h2><div class="controls"><button class="btn btn-primary">写入记录</button><button class="btn">执行筛选</button><button class="btn btn-danger">执行删除</button><button class="btn" disabled>写入中</button></div><p id="catalogFeedback" role="status"></p></section>
+<section><h2>筛选状态</h2><div id="filterChips" role="group" aria-label="示例类型筛选"><button class="chip is-active" aria-pressed="true">全部</button><button class="chip" aria-pressed="false">收入</button><button class="chip" aria-pressed="false">支出</button><button class="chip" aria-pressed="false">转账</button></div></section>
+<section><h2>金额输入与错误</h2><label for="amount">金额（元）</label><input class="input" id="amount" inputmode="decimal" type="number" min=".01" step=".01" aria-describedby="amountMessage"><p id="amountMessage" aria-live="polite">输入大于 0 的金额</p></section>
+<section><h2>流水与空状态</h2><div class="samples"><div class="sample" id="transaction"></div><div class="sample" id="empty"></div></div></section>
+<section><h2>弹窗与取消</h2><button class="btn" id="openDialog">执行删除</button><dialog id="dialog" aria-labelledby="dialogTitle" aria-describedby="dialogDescription"><h2 id="dialogTitle">执行删除</h2><p id="dialogDescription">此处仅演示确认流程，数据为模拟记录。</p><div class="controls"><button class="btn" id="cancelDialog" autofocus>取消</button><button class="btn btn-danger" id="executeDialog">执行删除</button></div></dialog></section>
+<section><h2>规则与证据</h2><p>规则索引和验收记录由构建生成到本页，保留源文件与测试定位。</p><pre id="rules"></pre></section>
+</main><script>
+const $=id=>document.getElementById(id);
+const money=value=>'¥'+(value/100).toFixed(2);
+$('transaction').innerHTML=NightLedgerUI.transactionHTML({id:'demo',date:'2026-12-03',type:'expense',category:'餐饮',account:'默认账户',amount:3800,note:'组件示例'},true,{esc:value=>String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),fmtDateShort:()=> '12-03',fmtDateCn:()=> '12月3日',yuan:money,flashId:null});
+$('empty').innerHTML=NightLedgerUI.emptyHTML('没有匹配的账目','清除筛选或写入一条记录。');
+document.querySelectorAll('.controls .btn,.row-edit').forEach(button=>button.addEventListener('click',()=>{$('catalogFeedback').textContent='已执行示例操作：'+button.textContent;}));
+$('filterChips').addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;for(const item of $('filterChips').children){item.classList.toggle('is-active',item===button);item.setAttribute('aria-pressed',String(item===button));}});
+$('fontScale').onchange=()=>{document.documentElement.style.fontSize=(16*Number($('fontScale').value))+'px';};
+$('motion').onchange=()=>{document.documentElement.classList.toggle('static-demo',$('motion').value==='reduce');};
+$('amount').oninput=()=>{const valid=Number($('amount').value)>0;$('amount').setAttribute('aria-invalid',String(!valid));$('amountMessage').textContent=valid?'金额有效':'请输入大于 0 的金额';};
+$('openDialog').onclick=()=>{$('dialog').showModal();$('cancelDialog').focus();};
+const closeDialog=()=>{$('dialog').close();$('openDialog').focus();};
+$('cancelDialog').onclick=closeDialog;$('executeDialog').onclick=()=>{closeDialog();$('catalogFeedback').textContent='模拟记录已删除';};
+$('dialog').addEventListener('close',()=>{$('openDialog').focus();});
+$('rules').textContent=JSON.stringify(/*RULE_DATA*/{},null,2);
+</script><style>.static-demo *{animation:none!important;transition:none!important;}dialog{max-width:560px;background:var(--surface-2);color:var(--ink);border:1px solid #88a7bb;border-radius:28px;padding:24px;}dialog::backdrop{background:#02060bbf;}</style></body></html>

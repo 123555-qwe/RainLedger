@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "android-1-1",
+      "title": "触摸目标（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.1"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ]
+    },
+    {
+      "id": "android-1-2",
+      "title": "字号（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.2"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ui.js",
+        "scripts/check-ui-runtime.py"
+      ]
+    },
+    {
+      "id": "android-1-3",
+      "title": "对比度（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.3"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ]
+    },
+    {
+      "id": "android-1-4",
+      "title": "布局与间距（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.4"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-5",
+      "title": "底部导航栏（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.5"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-6",
+      "title": "按钮（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.6"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-7",
+      "title": "动效（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.7"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-8",
+      "title": "深色主题（P1，本项目按 E-1 豁免）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.8"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-9",
+      "title": "组件规格（P0，2026-11-16 通读后新增）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.9"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-10",
+      "title": "必做的自检（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.10"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ]
+    },
+    {
+      "id": "android-1-11",
+      "title": "账本操作与反馈（P0）",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ]
+    },
+    {
+      "id": "android-1-12",
+      "title": "条件适用的组件行为",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.12"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": []
+    },
+    {
+      "id": "android-1-13",
+      "title": "新增交互的验收场景",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.13"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/tokens.css",
+        "ui/components.js"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ]
+    },
+    {
+      "id": "android-touch-target",
+      "title": "48dp 热区",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.1"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-target-gap",
+      "title": "相邻控件间距",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.1"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-input-size",
+      "title": "输入框字号与容器",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.2"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-text-contrast",
+      "title": "文字对比度",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.3"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-focus-visible",
+      "title": "焦点轮廓",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.3"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-safe-area",
+      "title": "系统栏与键盘安全区",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.4"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-four-destinations",
+      "title": "四项顶层导航",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.5"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-button-states",
+      "title": "按钮状态",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.6"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-reduced-motion",
+      "title": "减少动效",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.7"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui.js"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-dialog-focus",
+      "title": "弹窗焦点与取消",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.10"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-input-label",
+      "title": "常驻输入标签",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-inline-error",
+      "title": "就地错误关联",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-note-counter",
+      "title": "多行备注与字数提示",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-record-draft",
+      "title": "录入与编辑草稿",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-search-clear",
+      "title": "搜索与清空",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-empty-actions",
+      "title": "空状态操作",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-read-failure",
+      "title": "读取失败状态",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-task-feedback",
+      "title": "任务状态取消及重试",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-warning-queue",
+      "title": "警示去重与优先级",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-scroll-return",
+      "title": "页面滚动恢复",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-native-back",
+      "title": "Android 返回契约",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-chip-focus",
+      "title": "移除标签焦点",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.12"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ledger-interactions.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-transaction-row",
+      "title": "流水结构与金额",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    },
+    {
+      "id": "android-terminal-wording",
+      "title": "终端按钮语域",
+      "source": {
+        "path": "docs/Android_Material_强制令.md",
+        "section": "1.11"
+      },
+      "implementation": [
+        "账本新界面.html",
+        "ui/components.js",
+        "ui/tokens.css"
+      ],
+      "tests": [
+        "scripts/check-ui-runtime.py"
+      ],
+      "limitations": [
+        "测试覆盖以脚本实际断言为准；待补真机或人工证据"
+      ]
+    }
+  ]
+}
