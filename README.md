@@ -1,6 +1,41 @@
-# 夜账 RainLedger
+<div align="center">
 
-一款面向 Android 和浏览器的本地记账应用。雨夜终端提供快捷记账、收支明细、月度统计、预算、周期账单和备份恢复。金额以分存储，界面使用原生 JavaScript 和 CSS，Android 端由 Capacitor 6 承载。
+<img src="docs/screenshots/cover.png" width="100%" alt="夜账 RainLedger · 雨夜终端，月度支出与预算总览">
+
+### [下载 Android 安装包 · v1.0.5](https://github.com/123555-qwe/RainLedger/releases/download/v1.0.5/RainLedger-1.0.5.apk)
+
+Android 6.0 及以上　·　[版本说明与校验值](https://github.com/123555-qwe/RainLedger/releases/tag/v1.0.5)　·　[运行网页版](#在电脑上运行)　·　[使用许可](LICENSE)
+
+</div>
+
+**夜账 RainLedger** 是一款无需注册的离线记账应用。记下早上的一杯咖啡，看看这个月还剩多少预算，再从消费日历和年度报告里回顾钱花在了哪里。
+
+> **用过同包名调试版？** 正式版签名不同。请先把 JSON 备份导出到应用目录外并确认文件可读，再卸载调试版、安装正式版并恢复账本。卸载会清除应用内数据。
+
+## 应用截图
+
+| 月度总览 | 收支明细 | 分类统计 |
+| :---: | :---: | :---: |
+| [![首页显示本月收支和预算进度](docs/screenshots/overview.png)](docs/screenshots/overview.png) | [![按日期查看、搜索和筛选交易](docs/screenshots/details.png)](docs/screenshots/details.png) | [![支出占比环形图及分类排名](docs/screenshots/stats.png)](docs/screenshots/stats.png) |
+| 查看结余与剩余预算 | 按分类、账户或备注筛选 | 找出花费最多的类别 |
+
+<details>
+<summary><b>查看快捷记账和账本管理</b></summary>
+
+<p align="center">
+<img src="docs/screenshots/add.png" width="38%" alt="快捷记账面板，输入金额与选择分类">
+<img src="docs/screenshots/data.png" width="38%" alt="账本管理，分类、周期账单、备份恢复和其他设置">
+</p>
+
+</details>
+
+截图来自应用的移动端网页界面，使用虚构账单。安装包不包含这些演示流水。
+
+## 从第一笔开始
+
+1. 点 **记账**，选支出、收入或转账，输入金额和分类。补录多笔时可选 **记完继续**。
+2. 在 **总览** 设置月度预算。打开 **统计**，查看消费日历、月度趋势和年度报告。
+3. 在 **账本 → 备份恢复** 导出 JSON。Android 用户还可以选择自动备份目录。换机前请保留一份独立备份。
 
 ## 在电脑上运行
 
@@ -11,7 +46,7 @@ npm ci
 npm run build
 ```
 
-打开 [网页版](dist/index.html)。复制网页版时请将同目录的 river.png 一起带走。浏览器数据与本机浏览器配置和访问地址相关，清理站点数据或移动文件前先导出 JSON。
+在本机打开生成的 `dist/index.html`。复制网页版时请将同目录的 river.png 一起带走。浏览器数据与本机浏览器配置和访问地址相关，清理站点数据或移动文件前先导出 JSON。
 
 ## Android 调试版
 
@@ -44,7 +79,3 @@ sh gradlew assembleDebug
 **商业使用须事先获得相关权利人的单独书面许可。** 包括企业内部业务记账、收费应用、广告变现、商业托管和有偿客户交付。申请时请说明使用主体、产品、用途、分发方式及盈利模式。未获回复不代表获得许可。
 
 第三方代码遵循各自的许可证。图片、图标、字体及商标不在上述授权范围内。完整条款以 LICENSE 为准。
-
-## 发布状态
-
-当前为本地候选版本。公开前需核实素材授权、补齐第三方声明并公布商业授权联系方式。
